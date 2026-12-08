@@ -1,4 +1,7 @@
-.env
+# .env IS tracked on this PRIVATE repo for team use.
+# NEVER make the repository public while .env contains secrets.
+.env.local
+.env.*.local
 .venv/
 __pycache__/
 *.pyc
